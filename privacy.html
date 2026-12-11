@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — BrianAI Backups</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 44rem; margin: 4rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  .sub { color: #666; margin-top: 0; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  code { background: rgba(127,127,127,.15); padding: .1rem .35rem; border-radius: 3px; font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(127,127,127,.3);
+           font-size: .9rem; color: #666; }
+  a { color: #0b62d0; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="sub">BrianAI Backups — last updated 11 December 2026</p>
+
+<h2>Who this applies to</h2>
+<p>BrianAI Backups is a private application operated by a single individual for their own
+use. It has one user: its owner. This policy explains what the application does with the
+data it touches when that owner connects it to their own Google Drive account.</p>
+
+<h2>What data the application accesses</h2>
+<p>The application requests the Google Drive scope <code>drive.file</code>. This scope
+grants access only to files the application itself creates. It does not grant access to
+any other file in the Drive, and the application does not attempt to read any other file.</p>
+<p>The only Google account data used is the account identifier returned by Google during
+authorisation, together with an OAuth token stored on the owner's own machine. No profile
+information, contacts, email content or calendar data is requested or accessed.</p>
+
+<h2>What is stored in Google Drive</h2>
+<p>Encrypted OpenPGP archive files containing the owner's own backups, plus nothing else.
+Filenames follow the pattern <code>backup-&lt;timestamp&gt;.tar.gz.gpg</code>.</p>
+<p>Archives older than 90 days are removed automatically to bound storage use. Local copies
+are retained for 14 days.</p>
+
+<h2>Encryption and key custody</h2>
+<p>Archives are encrypted on the owner's machine before transfer. The private key required
+to decrypt them is held by the owner and is never transmitted to Google, to this website,
+or to any third party. Google therefore holds encrypted data it cannot read.</p>
+
+<h2>What is not collected</h2>
+<ul>
+  <li>No analytics, telemetry, cookies or tracking of any kind on this website.</li>
+  <li>No advertising identifiers or third-party scripts.</li>
+  <li>No personal data is sold, rented, shared or disclosed.</li>
+  <li>No data is transferred to any party other than Google Drive, at the owner's direction.</li>
+</ul>
+
+<h2>Third parties</h2>
+<p>The only third party involved is Google, which provides the Drive storage API. Google's
+handling of data in a Drive account is governed by Google's own terms and privacy policy.
+No other service receives any data.</p>
+
+<h2>Data retention and deletion</h2>
+<p>The owner may delete any archive at any time through Google Drive or through the
+application. Revoking the application's access in the Google Account permissions page
+immediately stops all further access.</p>
+
+<h2>Children</h2>
+<p>This application is not directed at children and has no users other than its owner.</p>
+
+<h2>Changes</h2>
+<p>Any material change to this policy will be published on this page with an updated date.</p>
+
+<h2>Contact</h2>
+<p>This is a private, non-commercial application with a single operator. Enquiries can be
+raised through the public issue tracker of the source repository that hosts this page.</p>
+
+<footer>
+  <a href="./index.html">Home</a> &nbsp;·&nbsp; BrianAI Backups
+</footer>
+
+</body>
+</html>
